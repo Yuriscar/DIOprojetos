@@ -1,0 +1,21 @@
+/* rolagem suave ao clicar no índice */
+html { scroll-behavior: smooth; }
+
+/* fundo, texto e fonte da página toda */
+body {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* centraliza e limita a largura */
+main, footer {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1, h2 { color: #38bdf8; }
+a { color: #7dd3fc; }
+hr { border-color: #334155; }
